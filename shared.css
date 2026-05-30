@@ -1,0 +1,16 @@
+.stop-icon .octagon {
+    -fx-fill: rgb(160, 30, 30);
+}
+.stop-icon .label {
+    -fx-text-fill: rgb(230, 210, 210);
+    -fx-font-size: 6px;
+}
+.stop-icon:bj-large .octagon {
+    -fx-stroke: rgb(220, 80, 80);
+    -fx-stroke-type: inside;
+    -fx-stroke-width: 1;
+}
+.stop-icon:bj-large .label {
+    -fx-font-size: 10px;
+    -fx-text-fill: rgb(240, 220, 220);
+}

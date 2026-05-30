@@ -1,0 +1,60 @@
+/* Editor menubar — "Class", "Edit", "Tools", "Options" etc. */
+.editor-menubar {
+    -fx-font-size: 15;
+    -fx-font-family: System;
+    -fx-background-color: rgb(18, 18, 28);
+    /* JavaFX MenuBar text is set via -fx-text-fill on the menu labels */
+}
+
+/* Individual menu buttons in the bar */
+.editor-menubar .menu {
+    -fx-background-color: transparent;
+}
+.editor-menubar .menu .label {
+    -fx-text-fill: rgb(220, 228, 250);
+    -fx-font-size: 15px;
+}
+.editor-menubar .menu:hover,
+.editor-menubar .menu:focused,
+.editor-menubar .menu:showing {
+    -fx-background-color: rgb(40, 45, 68);
+}
+.editor-menubar .menu:hover .label,
+.editor-menubar .menu:focused .label,
+.editor-menubar .menu:showing .label {
+    -fx-text-fill: rgb(255, 255, 255);
+}
+
+/* Dropdown menu items */
+.editor-menubar .context-menu {
+    -fx-background-color: rgb(22, 24, 36);
+    -fx-border-color: rgb(50, 55, 78);
+    -fx-border-width: 1;
+}
+.editor-menubar .menu-item .label {
+    -fx-text-fill: rgb(210, 218, 245);
+}
+.editor-menubar .menu-item:focused {
+    -fx-background-color: rgb(40, 60, 110);
+}
+.editor-menubar .menu-item:focused .label {
+    -fx-text-fill: rgb(255, 255, 255);
+}
+
+/* Line numbers right-click context menu */
+.line-numbers-context-menu {
+    -fx-font-size: 15;
+    -fx-font-family: System;
+    -fx-background-color: rgb(22, 24, 36);
+    -fx-border-color: rgb(50, 55, 78);
+    -fx-border-width: 1;
+}
+.line-numbers-context-menu .menu-item .label {
+    -fx-text-fill: rgb(210, 218, 245);
+}
+.line-numbers-context-menu .menu-item:focused {
+    -fx-background-color: rgb(40, 60, 110);
+}
+.line-numbers-context-menu .menu-item:focused .label {
+    -fx-text-fill: rgb(255, 255, 255);
+}

@@ -1,0 +1,13 @@
+.selection-highlight, .birdseye-selection {
+    -fx-arc-height: 7;
+    -fx-arc-width: 7;
+    -fx-stroke: rgb(90, 140, 220);
+    -fx-stroke-width: 2;
+    -fx-fill: transparent;
+}
+.selection-highlight-normal {
+    -fx-fill: transparent;
+}
+.selection-highlight-delete {
+    -fx-fill: rgba(220, 50, 50, 0.45);
+}

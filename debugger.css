@@ -1,0 +1,62 @@
+.debugger-var-cell {
+    -fx-spacing: 0.4em;
+    -fx-alignment: center-left;
+}
+.debugger-var-cell > .debugger-var-name {
+    -fx-font-weight: bold;
+}
+.debugger-stack, .debugger-var-cell {
+    -fx-font-family: "JetBrains Mono", "Fira Code", "Source Code Pro", monospace;
+}
+.debugger-var-object-ref {
+    -fx-cursor: hand;
+}
+.debugger-section {
+    -fx-padding: 0.5em;
+}
+.debugger-thread-combo {
+    -fx-max-width: 800px;
+}
+.debugger .split-pane {
+    -fx-background-color: rgb(18, 18, 24), rgb(18, 18, 24);
+}
+
+.debugger .terminate-icon {
+    -fx-stroke: rgb(255, 80, 80);
+    -fx-stroke-type: inside;
+    -fx-stroke-width: 1;
+    -fx-fill: rgb(180, 30, 30);
+}
+.debugger .step-icon {
+    -fx-alignment: center;
+}
+.debugger .step-icon-arrow, .debugger .step-icon-bar, .debugger .continue-icon-arrow, .debugger .step-into-icon {
+    -fx-stroke: rgb(80, 220, 140);
+    -fx-stroke-type: inside;
+    -fx-stroke-width: 1;
+    -fx-fill: rgb(40, 180, 100);
+}
+.debugger .debugger-buttons {
+    -fx-hgap: 1em;
+    -fx-vgap: 1em;
+    -fx-padding: 1em;
+    -fx-alignment: center;
+    -fx-background-color: rgb(22, 22, 30);
+    -fx-border-color: rgb(45, 45, 60);
+    -fx-border-width: 1 0 0 0;
+}
+.debugger .debugger-buttons .button {
+    -fx-max-width: 9999;
+    -fx-max-height: 9999;
+    -fx-graphic-text-gap: 0.5em;
+    -fx-background-color: rgb(35, 35, 50);
+    -fx-text-fill: rgb(200, 200, 220);
+    -fx-border-color: rgb(60, 60, 80);
+    -fx-border-width: 1;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+.debugger .debugger-buttons .button:hover {
+    -fx-background-color: rgb(50, 50, 72);
+    -fx-border-color: rgb(90, 140, 220);
+}

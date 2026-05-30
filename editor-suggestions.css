@@ -1,0 +1,116 @@
+/* Styles for suggestions (i.e. code completion) */
+
+.root {
+  suggestion-background: rgb(25, 26, 36);
+}
+
+.suggestion-list {
+    -fx-background-color: suggestion-background;
+    -fx-padding: 2 0 0 0;
+    -fx-border-color: rgb(50, 55, 75);
+    -fx-border-width: 1;
+    -fx-border-style: solid outside;
+
+    -bj-pref-width: 25em;
+    -bj-type-width: 5em;
+}
+
+.suggestion {
+    -fx-padding: 0 2 0 0;
+    -fx-cursor: hand;
+    -fx-background-color: transparent;
+}
+
+.suggestion-cell {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+    -fx-text-fill: rgb(190, 200, 225);
+}
+
+.suggestion-prefix, .suggestion-matching, .suggestion-next, .suggestion-suffix {
+    -fx-label-padding: 0 -2 0 0;
+    -fx-text-fill: rgb(190, 200, 225);
+}
+.suggestion-matching, .suggestion-type:bj-match {
+    -fx-underline: true;
+}
+
+.suggestion-next {
+    -fx-font-weight: bold;
+    -fx-text-fill: rgb(120, 180, 255);
+}
+.suggestion-button-hint {
+    -fx-font-size: 75%;
+    -fx-border-color: rgb(55, 60, 85);
+    -fx-border-radius: 2;
+    -fx-label-padding: 1;
+    -fx-background-color: transparent;
+    -fx-background-radius: 2;
+    -fx-text-fill: rgb(130, 140, 170);
+}
+
+.suggestion:bj-suggestion-highlight {
+    -fx-background-color: rgb(30, 50, 65);
+}
+
+.suggestion-similar-heading {
+    -fx-label-padding: 2 0 2 20;
+    -fx-background-color: rgb(22, 23, 32);
+    -fx-text-fill: rgb(90, 100, 130);
+    -fx-border-color: transparent;
+    -fx-border-width: 5 0 2 0;
+}
+
+/* De-emphasise similar suggestions */
+.suggestion:bj-suggestion-similar .label {
+    -fx-text-fill: rgb(90, 100, 130);
+}
+
+.suggestion-none {
+    -fx-label-padding: 10 20 10 20;
+    -fx-text-fill: rgb(90, 100, 130);
+}
+
+.suggestion-javadoc, .suggestion-file-preview {
+    -fx-background-color: rgb(20, 22, 32);
+    -fx-background-radius: 0 5 5 0;
+    -fx-border-color: rgb(45, 50, 70);
+    -fx-border-width: 1;
+    -fx-border-radius: 0 5 5 0;
+    -fx-border-style: solid outside;
+}
+.suggestion-file-preview {
+    -fx-padding: 20 20 20 20;
+}
+.suggestion-javadoc .web-view {
+    -fx-font-smoothing-type: gray;
+    -fx-content-menu-enabled: false;
+}
+
+/* Remove focus highlight on scroll bar */
+.suggestion-list-scroll-pane:focused {
+    -fx-background-color: -fx-box-border, -fx-box-border, -fx-background !important;
+}
+
+.suggestion-more-label {
+    -fx-text-fill: rgb(110, 120, 150);
+    -fx-background-color: transparent;
+    -fx-font-style: italic;
+    -fx-padding: 3;
+    -fx-wrap-text: true;
+}
+
+.suggestion-more-label-pane {
+    -fx-background-color: rgb(25, 26, 36);
+    -fx-border-width: 1 0 1 0;
+    -fx-border-color: rgb(45, 50, 70) transparent rgb(45, 50, 70) transparent;
+    -fx-border-style: solid inside;
+}
+.suggestion-more-label-pane:bj-at-top {
+    -fx-border-width: 1 0 1 0;
+    -fx-border-color: rgb(45, 50, 70) transparent rgb(45, 50, 70) transparent;
+}
+
+.suggestion-top-level {
+    -fx-padding: 1;
+}

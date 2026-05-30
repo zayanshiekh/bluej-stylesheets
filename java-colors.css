@@ -1,0 +1,78 @@
+/* Java syntax highlighting — dark theme */
+
+.token-keyword1 {
+    -fx-fill: #c792ea; /* purple — control flow: if, else, return, etc. */
+}
+.token-keyword2 {
+    -fx-fill: #ff6b6b; /* soft red — class, interface, enum */
+}
+.token-keyword3 {
+    -fx-fill: #82aaff; /* blue — import, package, extends */
+}
+
+.token-comment-normal {
+    -fx-fill: #546e7a; /* muted blue-grey */
+}
+.token-comment-javadoc {
+    -fx-fill: #607d8b; /* slightly brighter for javadoc */
+}
+.token-comment-special {
+    -fx-fill: #89ddff; /* cyan for special comments */
+}
+
+.token-primitive {
+    -fx-fill: #f78c6c; /* warm orange — int, double, boolean, etc. */
+}
+.token-char-literal {
+    -fx-fill: #c3e88d; /* green-yellow */
+}
+.token-string-literal {
+    -fx-fill: #c3e88d; /* green-yellow */
+}
+.token-label {
+    -fx-fill: #7986cb; /* muted indigo */
+}
+.token-invalid {
+    -fx-fill: #ff5370; /* bright red for invalid tokens */
+}
+/* Default text colour */
+.token-default {
+    -fx-fill: rgb(188, 192, 208);
+}
+
+.scope-colors {
+    -bj-background-color: rgb(15, 15, 22);
+
+    -bj-class-color: rgb(18, 19, 28);
+    -bj-class-outer-color: rgb(20, 21, 32);
+    -bj-class-inner-color: rgb(22, 23, 34);
+
+    -bj-method-color: rgb(20, 22, 32);
+    -bj-method-outer-color: rgb(24, 26, 38);
+
+    -bj-selection-color: rgb(26, 30, 48);
+    -bj-selection-outer-color: rgb(30, 34, 52);
+
+    -bj-iteration-color: rgb(22, 28, 36);
+    -bj-iteration-outer-color: rgb(25, 32, 40);
+
+    -bj-breakpoint-overlay-color: rgba(200, 50, 50, 0.5);
+    -bj-step-overlay-color: rgba(50, 180, 100, 0.45);
+}
+
+.moe-step-mark-icon {
+    -fx-fill: rgb(50, 200, 120);
+    -fx-stroke: rgb(15, 15, 22);
+}
+
+.moe-editor-pane {
+    -fx-background-color: rgb(15, 15, 22);
+    -fx-highlight-fill: hsb(215, 50%, 32%);
+}
+
+.moe-find-result {
+    -rtfx-background-color: hsb(40, 60%, 35%);
+}
+.moe-editor-pane .caret {
+   -fx-stroke: rgb(180, 200, 255);
+}

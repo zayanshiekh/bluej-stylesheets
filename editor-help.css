@@ -1,0 +1,33 @@
+.frame-editor-key-help-pane {
+   -fx-background-color: hsba(225, 20%, 10%, 0.95);
+   -fx-background-radius: 10;
+   -fx-padding: 10 10 10 0;
+   -fx-vgap: 4;
+   -fx-hgap: 10;
+}
+
+.frame-editor-key-help-pane .label {
+   -fx-text-fill: rgb(190, 200, 225);
+}
+
+.frame-editor-key-help-pane .keyboard-key {
+   -fx-border-color: rgb(70, 80, 110);
+   -fx-border-radius: 4;
+   -fx-background-color: rgb(30, 32, 48);
+   -fx-min-width: 1.5em;
+   -fx-min-height: 1.5em;
+   -fx-text-alignment: center;
+   -fx-alignment: center;
+   -fx-text-fill: rgb(180, 190, 220);
+}
+
+.frame-tooltip {
+   -fx-text-fill: rgb(200, 210, 230);
+   -fx-background-color: hsba(225, 20%, 10%, 0.92);
+   -fx-background-radius: 8;
+   -fx-padding: 8 10 8 10;
+}
+.frame-tooltip:bj-tight-border {
+    -fx-background-radius: 5;
+    -fx-padding: 5;
+}

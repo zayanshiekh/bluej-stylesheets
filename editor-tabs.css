@@ -1,0 +1,39 @@
+.tabbed-editor > .tab-header-area > .tab-header-background {
+    -fx-background-color: rgb(13, 13, 20);
+}
+
+/* Unselected tabs */
+.tabbed-editor > .tab-header-area .tab {
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: rgb(50, 55, 78);
+    -fx-background-color: rgb(20, 20, 30);
+}
+.tabbed-editor > .tab-header-area .tab .tab-label {
+    /* Bright enough to read clearly against dark tab strip */
+    -fx-text-fill: rgb(185, 195, 225);
+}
+
+/* Error tab */
+.tabbed-editor > .tab-header-area .bj-tab-error .tab-label {
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: rgb(230, 65, 65);
+    -fx-text-fill: rgb(255, 120, 120);
+}
+
+/* Selected tab — lighter background, white-ish text */
+.tabbed-editor > .tab-header-area .moe-tab:selected {
+    -fx-background-color: rgb(32, 34, 52) !important;
+    -fx-border-color: transparent !important;
+}
+.tabbed-editor > .tab-header-area .moe-tab:selected .tab-label {
+    -fx-text-fill: rgb(240, 245, 255);
+    -fx-font-weight: bold;
+}
+
+.tabbed-editor > .tab-header-area {
+    -fx-padding: 2 5 -1 5;
+}
+
+.tabbed-editor .tab-close-button:hover {
+    -fx-background-color: rgb(190, 45, 45);
+}

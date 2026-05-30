@@ -1,0 +1,151 @@
+.moe-top-bar {
+    -fx-padding: 0.75em 1em 0.75em 1em;
+    -fx-background-color: rgb(15, 15, 22), rgb(20, 20, 30);
+    -fx-background-insets: 0 0 0 0, 0 0 1 0;
+}
+.moe-top-bar-buttons {
+    -fx-hgap: 0.5em;
+}
+.moe-top-bar-buttons > .button {
+    -fx-label-padding: 0 0.3em 0 0.3em;
+    -fx-background-color: rgb(28, 30, 44);
+    -fx-text-fill: rgb(175, 185, 215);
+    -fx-border-color: rgb(45, 50, 70);
+    -fx-border-width: 1;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+.moe-top-bar-buttons > .button:hover {
+    -fx-background-color: rgb(40, 45, 65);
+    -fx-border-color: rgb(80, 130, 210);
+}
+.moe-bottom-bar {
+    -fx-background-color: rgb(15, 15, 22), rgb(20, 20, 30);
+    -fx-background-insets: 0 0 0 0, 1 0 0 0;
+}
+.moe-bottom-status-row {
+    -fx-padding: 0.3em 0.5em 0.3em 0.5em;
+}
+.moe-status-label-wrapper {
+    -fx-border-style: solid inside;
+    -fx-border-color: rgb(40, 42, 60);
+    -fx-border-width: 0 0 0 1;
+}
+.moe-status-label-wrapper:bj-status-error {
+    -fx-cursor: hand;
+}
+.moe-status-label-wrapper .label {
+    -fx-font-family: "JetBrains Mono", "Fira Code", "Source Code Pro", monospace;
+    -fx-font-style: italic;
+    -fx-text-fill: rgb(90, 100, 130);
+    -fx-label-padding: 0 8 0 8;
+    -fx-text-alignment: center;
+    -fx-min-width: 5em;
+    -fx-alignment: top-center;
+}
+.moe-status-label-wrapper .error-count-label {
+    -fx-font-style: normal;
+    -fx-text-fill: rgb(220, 100, 100);
+    -fx-underline: true;
+}
+.moe-info {
+    -fx-font-family: "JetBrains Mono", "Fira Code", "Source Code Pro", monospace;
+}
+.moe-info-text {
+    -fx-fill: rgb(110, 120, 150);
+}
+
+.moe-find-panel {
+    -fx-padding: 0.5em 1em 0.5em 1em;
+    -fx-border-style: solid inside;
+    -fx-border-color: rgb(40, 42, 60);
+    -fx-border-width: 0 0 1 0;
+    -fx-border-insets: 0 5 0 5;
+    -fx-background-color: rgb(20, 20, 30);
+}
+.moe-find-label {
+    -fx-alignment: center-right;
+    -fx-text-alignment: right;
+    -fx-text-fill: rgb(140, 150, 180);
+}
+.moe-find-panel .button {
+    -fx-label-padding: 0 0.5em 0 0.5em;
+    -fx-background-color: rgb(28, 30, 44);
+    -fx-text-fill: rgb(175, 185, 215);
+    -fx-border-color: rgb(45, 50, 70);
+    -fx-border-width: 1;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+.moe-find-panel .button:hover {
+    -fx-background-color: rgb(40, 45, 65);
+    -fx-border-color: rgb(80, 130, 210);
+}
+.moe-find-options {
+    -fx-spacing: 3em;
+}
+.moe-find-grid {
+    -fx-vgap: 0.5em;
+    -fx-hgap: 0.5em;
+}
+
+.moe-line-label {
+    -fx-font-size: 10px;
+    -fx-alignment: center-right;
+    -fx-graphic-text-gap: 0;
+    -fx-label-padding: 0 2 0 0;
+    -fx-background-color: rgb(15, 15, 22), rgb(20, 20, 30);
+}
+.moe-editor-pane:bj-printing:bj-line-numbers .moe-line-label {
+    -fx-alignment: top-right;
+    -fx-label-padding: 4 2 0 0;
+}
+.moe-editor-pane:bj-printing:bj-line-numbers .moe-line-label {
+    -fx-font-size: 4pt;
+}
+.moe-editor-pane:bj-screen .moe-line-label, .moe-editor-pane:bj-printing:bj-line-numbers .moe-line-label {
+    -fx-min-width: 24;
+    -fx-pref-width: 24;
+    -fx-max-width: 24;
+    -fx-background-insets: 0 0 0 0, 0 1 0 0;
+}
+/* Hide when printing without line numbers */
+.moe-editor-pane:bj-printing .moe-line-label {
+    -fx-min-width: 0;
+    -fx-pref-width: 0;
+    -fx-max-width: 0;
+    -fx-background-color: rgb(15, 15, 22);
+    -fx-background-insets: 0;
+}
+.moe-editor-pane:bj-uncompiled .moe-line-label {
+    -fx-background-color: rgb(15, 15, 22), rgb(26, 24, 20);
+    -fx-background-insets: -1 0 -1 0, -1 1 -1 0;
+}
+.moe-line-label:bj-breakpoint, .moe-line-label:bj-step-mark {
+    -fx-label-padding: 0;
+}
+.moe-editor-pane:bj-uncompiled .moe-line-label:bj-error {
+    -fx-background-color: rgb(80, 25, 25);
+}
+.moe-editor-pane {
+    -fx-caret-blink-rate: 0s;
+}
+.moe-background {
+    -fx-background-color: rgb(15, 15, 22);
+}
+
+.moe-code-error {
+    /* Error underline handled in code */
+}
+.moe-find-field:bj-no-find-result {
+    -fx-text-fill: rgb(220, 80, 80);
+}
+.moe-editor-pane:bj-screen .moe-bracket-highlight {
+    -rtfx-background-color: rgb(35, 40, 58);
+}
+
+/* colors are in java-colors.css */
+.moe-step-mark-icon {
+    -fx-stroke-width: 1;
+    -fx-stroke-type: outside;
+}

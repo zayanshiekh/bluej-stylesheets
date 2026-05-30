@@ -1,0 +1,77 @@
+.terminal-split {
+    -fx-orientation: vertical;
+}
+.terminal-output {
+    -fx-fill: rgb(200, 205, 220);
+}
+.terminal-input {
+    -fx-fill: rgb(110, 175, 255);
+}
+.terminal-method-record {
+    -fx-fill: rgb(200, 150, 100);
+}
+.terminal-error {
+    -fx-fill: rgb(255, 110, 110);
+}
+.terminal-stack-link {
+    -fx-fill: rgb(255, 170, 170);
+    -rtfx-underline-color: rgb(230, 90, 90);
+    -rtfx-underline-width: 2;
+    -fx-cursor: hand;
+}
+.terminal-stack-foreign {
+    -fx-fill: rgb(75, 82, 108);
+}
+
+/* Show prompt text even when focused */
+.terminal-input-field {
+    -fx-prompt-text-fill: rgb(70, 78, 105);
+    -fx-background-color: rgb(14, 14, 20);
+    -fx-text-fill: rgb(200, 205, 220);
+    -fx-control-inner-background: rgb(14, 14, 20);
+}
+
+/* Force dark background on the terminal window itself */
+.terminal {
+    -fx-background-color: rgb(14, 14, 20);
+    -fx-control-inner-background: rgb(14, 14, 20);
+}
+
+/* Target the TextFlow/TextArea inside the terminal */
+.terminal .text-area {
+    -fx-background-color: rgb(14, 14, 20);
+    -fx-control-inner-background: rgb(14, 14, 20);
+    -fx-text-fill: rgb(200, 205, 220);
+}
+.terminal .text-area .content {
+    -fx-background-color: rgb(14, 14, 20);
+}
+.terminal .text-area > .scroll-pane {
+    -fx-background-color: rgb(14, 14, 20);
+}
+.terminal .text-area > .scroll-pane > .viewport {
+    -fx-background-color: rgb(14, 14, 20);
+}
+.terminal .virtual-flow {
+    -fx-background-color: rgb(14, 14, 20);
+}
+.terminal .virtual-flow .clipped-container {
+    -fx-background-color: rgb(14, 14, 20);
+}
+.terminal .virtual-flow .sheet {
+    -fx-background-color: rgb(14, 14, 20);
+}
+/* RichTextFX area used by BlueJ terminal */
+.terminal .styled-text-area {
+    -fx-background-color: rgb(14, 14, 20);
+}
+.terminal .styled-text-area .text-flow-wrapper {
+    -fx-background-color: rgb(14, 14, 20);
+}
+/* General scroll pane inside terminal */
+.terminal > .scroll-pane,
+.terminal > .scroll-pane > .viewport,
+.terminal .scroll-pane > .viewport {
+    -fx-background-color: rgb(14, 14, 20);
+    -fx-background: rgb(14, 14, 20);
+}

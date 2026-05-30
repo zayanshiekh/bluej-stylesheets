@@ -1,0 +1,336 @@
+.root {
+    class-target: rgb(55, 60, 90);
+    test-target: rgb(40, 72, 55);
+    css-target: rgb(40, 60, 72);
+    text-target: rgb(45, 55, 70);
+    externalfile-target: rgb(35, 65, 80);
+    window-background: rgb(15, 15, 22);
+    class-diagram: rgb(20, 20, 30);
+    object-bench: rgb(20, 22, 32);
+    codepad: rgb(18, 20, 28);
+    codepad-input: rgb(22, 24, 35);
+    pane-border-color: rgb(40, 42, 58);
+}
+
+.pmf-root {
+    -fx-padding: 10px 10px 4px 10px;
+    -fx-background-color: window-background;
+}
+.split-pane {
+    -fx-padding: 0;
+    -fx-background-insets: 20;
+    -fx-background-color: window-background;
+}
+.split-pane > .split-pane-divider {
+   -fx-border-color: transparent;
+   -fx-background-color: transparent;
+   -fx-padding: 2px 2px 2px 2px;
+}
+.pmf-central-pane {
+    -fx-border-width: 1;
+    -fx-border-color: pane-border-color;
+    -fx-border-radius: 6px;
+}
+.pmf-central-pane > .scroll-pane, .pmf-central-pane > .scroll-pane > .viewport {
+    -fx-background-radius: 6px;
+}
+.pmf-empty-project-msg {
+    -fx-text-fill: rgb(70, 78, 105);
+    -fx-font-size: 14pt;
+}
+.pmf-no-classes-msg {
+    -fx-text-fill: rgb(70, 78, 105);
+    -fx-font-size: 14pt;
+}
+
+.triangle-arrow {
+    -fx-cursor: hand;
+    -fx-fill: rgb(65, 72, 100);
+}
+.triangle-arrow:hover {
+    -fx-fill: rgb(100, 120, 180);
+}
+.pmf-triangle-foldout-wrapper:bj-hover-long {
+    -fx-background-color: rgb(28, 30, 45);
+    -fx-cursor: hand;
+}
+
+.team-test-foldout-content {
+    -fx-padding: 10px 0 0 0;
+    -fx-spacing: 10px;
+}
+.pmf-tools {
+    -fx-padding: 0 0 8px 0;
+    -fx-alignment: center;
+}
+.pmf-tools, .pmf-tools-top, .pmf-tools-team-items, .pmf-tools-test-items {
+    -fx-spacing: 8px;
+    -fx-fill-width: true;
+    -fx-max-width: 130px;
+}
+.pmf-tools .button {
+    -fx-padding: 0.333333em;
+    -fx-max-width: 9999;
+    -fx-background-color: rgb(28, 30, 44);
+    -fx-text-fill: rgb(170, 180, 210);
+    -fx-border-color: rgb(45, 50, 70);
+    -fx-border-width: 1;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+.pmf-tools .button:hover {
+    -fx-background-color: rgb(40, 45, 65);
+    -fx-border-color: rgb(80, 130, 210);
+    -fx-text-fill: rgb(200, 215, 245);
+}
+.pmf-tools > .titled-pane > .content > * {
+    -fx-padding: 0;
+}
+.pmf-tools-top, .pmf-tools > .titled-pane > .content {
+    -fx-padding: 8px;
+}
+
+.pmf-tools-test > .title, .pmf-tools-team > .title {
+    -fx-padding: 0.3333em 0.75em 0em 0;
+    -fx-background-color: transparent;
+}
+.pmf-tools-test > .title > .text, .pmf-tools-team > .title > .text {
+    -fx-fill: rgb(80, 90, 120);
+    -fx-font-weight: bold;
+}
+.pmf-tools-test > .content, .pmf-tools-team > .content {
+    -fx-border-width: 0;
+    -fx-background-color: transparent;
+}
+.pmf-tools-test-recording-button {
+    -fx-padding: 0 0 0 16px;
+}
+.machine-icon-container {
+    -fx-min-width: 160px;
+    -fx-alignment: center;
+    -fx-spacing: 3px;
+}
+.machine-icon-bar-holder {
+    -fx-border-width: 1;
+    -fx-border-style: solid inside;
+    -fx-border-color: rgb(45, 50, 70);
+    -fx-border-radius: 4;
+}
+.machine-icon-bar:bj-active {
+    -fx-stroke: rgb(50, 100, 200);
+    -fx-fill: rgb(40, 80, 160);
+}
+.machine-icon-bar {
+    -fx-arc-height: 6;
+    -fx-arc-width: 6;
+    -fx-stroke-width: 1;
+    -fx-stroke: transparent;
+    -fx-fill: transparent;
+    -fx-stroke-type: inside;
+}
+.reset-vm-button {
+    -fx-padding: 3 5 0 5;
+}
+.reset-vm-button:bj-no-hover {
+    -fx-background-color: transparent, transparent, transparent, transparent;
+}
+.reset-vm-button-arrow {
+    -fx-stroke-width: 2;
+    -fx-stroke: rgb(80, 90, 120);
+}
+
+.test-status-message {
+    -fx-label-padding: 0 20px 0 0;
+    -fx-text-fill: rgb(150, 165, 200);
+}
+
+/* Class Diagram */
+.class-diagram, .package-target-preview {
+    -fx-background-color: class-diagram;
+    -fx-background-radius: 6px;
+}
+.class-diagram:bj-drawing-extends {
+    -fx-background-color: derive(class-diagram, -15%);
+}
+.class-diagram {
+    -fx-padding: 0 10 10 0;
+}
+.package-target-preview-wrapper {
+    -fx-padding: 5;
+}
+.package-target-preview {
+    -fx-opacity: 0.75;
+    -fx-border-width: 0.5;
+    -fx-border-color: rgb(55, 60, 85);
+    -fx-border-style: solid outside;
+}
+.class-target, .package-target, .package-target-preview-item, .css-target, .text-target, .externalfile-target {
+    -fx-border-width: 1;
+    -fx-border-color: rgb(55, 60, 85);
+    -fx-border-style: solid outside;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+.css-target {
+    -fx-background-color: css-target;
+}
+.text-target {
+    -fx-background-color: text-target;
+}
+.externalfile-target {
+    -fx-background-color: externalfile-target;
+}
+
+.class-target, .class-target:bj-resizing, .class-target:bj-resizing:hover,
+  .package-target-preview-item {
+    -fx-background-color: class-target;
+}
+.class-target:hover {
+    -fx-background-color: derive(class-target, 20%);
+    -fx-border-color: rgb(90, 120, 190);
+}
+.class-target:bj-unittest {
+    -fx-background-color: test-target;
+}
+.class-target:bj-unittest:hover {
+    -fx-background-color: derive(test-target, 20%);
+    -fx-border-color: rgb(60, 160, 100);
+}
+.class-target:bj-selected, .package-target:bj-selected, .css-target:bj-selected, .text-target:bj-selected, .externalfile-target:bj-selected {
+    -fx-border-width: 2;
+    -fx-border-color: rgb(90, 140, 220);
+}
+.class-target-name {
+    -fx-border-width: 0 0 1 0;
+    -fx-border-color: rgb(45, 50, 70);
+    -fx-text-fill: rgb(200, 215, 245);
+}
+.class-target-name, .package-target-name {
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-font-size: 10pt;
+}
+.class-target-extra {
+    -fx-alignment: center;
+    -fx-font-size: 8pt;
+    -fx-text-fill: rgb(130, 145, 180);
+}
+.class-action-inbuilt > .label, .object-action-inbuilt > .label {
+    -fx-text-fill: rgb(220, 110, 110);
+}
+.object-action-inbuilt > .label {
+    -fx-font-style: italic;
+}
+.package-target, .package-target:bj-resizing, .package-target:bj-resizing:hover {
+    -fx-background-color: rgb(60, 35, 70);
+}
+.package-target:hover {
+    -fx-background-color: rgb(75, 44, 88);
+    -fx-border-color: rgb(140, 80, 170);
+}
+.marquee {
+    -fx-stroke-width: 2;
+    -fx-stroke: rgb(90, 140, 220);
+    -fx-stroke-type: outside;
+    -fx-fill: rgba(60, 100, 200, 0.12);
+}
+.pmf-create-extends-tip {
+    -fx-background-color: rgb(22, 22, 32);
+    -fx-text-fill: rgb(190, 200, 225);
+    -fx-label-padding: 4px;
+    -fx-background-radius: 5px;
+    -fx-border-color: rgb(55, 60, 85);
+    -fx-border-width: 1;
+    -fx-border-radius: 5px;
+}
+
+/* Object Bench */
+.object-bench.scroll-pane {
+    -fx-border-width: 1;
+    -fx-border-color: pane-border-color;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+.object-bench > .viewport {
+    -fx-background-color: object-bench;
+    -fx-background-radius: 6px;
+}
+.object-bench-panel {
+    -fx-background-color: object-bench;
+    -fx-background-radius: 6px;
+    -fx-padding: 0 12px 0 0;
+}
+.object-wrapper {
+    -fx-padding: 5px;
+}
+.object-wrapper-text {
+    -fx-text-fill: rgb(180, 195, 230);
+    -fx-text-alignment: center;
+}
+.object-debug-highlight {
+    -fx-fill: null;
+    -fx-stroke-type: inside;
+    -fx-stroke-width: 3;
+    -fx-stroke-dash-array: 6 12;
+    -fx-stroke: rgb(50, 200, 120);
+}
+
+/* Code Pad */
+.codepad {
+    -fx-border-width: 1;
+    -fx-border-color: pane-border-color;
+    -fx-border-radius: 6px;
+}
+.codepad-history {
+    -fx-min-height: 50;
+    -fx-background-color: codepad;
+    -fx-background-radius: 6px;
+    -fx-padding: 2;
+}
+.codepad-history:focused {
+    -fx-background-color: rgb(55, 60, 85), codepad;
+    -fx-background-insets: 0, 2;
+    -fx-background-radius: 6px, 7px;
+}
+
+.codepad-row {
+    -fx-text-fill: rgb(190, 200, 225);
+    -fx-wrap-text: false;
+    -fx-background-color: codepad;
+    -fx-background-radius: 6px;
+    -fx-padding: 4px 0px 0px 10px;
+}
+.codepad-history:focused .codepad-row:selected {
+    -fx-background-color: rgb(35, 50, 75);
+}
+.codepad-row:bj-codepad-error {
+    -fx-text-fill: rgb(220, 80, 80);
+}
+.codepad-row:bj-codepad-output {
+    -fx-text-fill: rgb(80, 195, 120);
+}
+.codepad-row:bj-codepad-error,
+.codepad-row:bj-codepad-output {
+    -fx-padding: 0px 0px 0px 10px;
+    -fx-graphic-text-gap: 10px;
+}
+.codepad-row:bj-codepad-terminated-after {
+    -fx-border-width: 0 0 2 0;
+    -fx-border-color: rgb(45, 50, 70);
+}
+
+.codepad .text-field {
+    -fx-background-color: rgb(35, 40, 58), codepad-input;
+    -fx-background-radius: 5px, 6px;
+}
+.codepad .text-field:focused {
+    -fx-background-color: rgb(80, 130, 210), codepad-input;
+    -fx-background-radius: 5px, 6px;
+    -fx-background-insets: 0, 2;
+}
+
+.codepad-add-object-arrow {
+    -fx-stroke: rgba(140, 100, 180, 0.8);
+    -fx-stroke-width: 6;
+    -fx-stroke-line-join: round;
+}
